@@ -1,0 +1,17 @@
+bin/
+build/bin/
+frontend/dist/
+frontend/node_modules/
+frontend/wailsjs/
+*.exe
+*.app
+*.dmg
+*.msi
+*.deb
+*.rpm
+*.AppImage
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db

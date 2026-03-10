@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "go-desktop",
+  "outputfilename": "Go Desktop App",
+  "frontend:install": "pnpm install",
+  "frontend:build": "pnpm build",
+  "frontend:dev:watcher": "pnpm dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Developer",
+    "email": "developer@example.com"
+  },
+  "info": {
+    "companyName": "Go Desktop",
+    "productName": "Go Desktop App",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2024",
+    "comments": "A cross-platform desktop application built with Wails and React"
+  }
+}
